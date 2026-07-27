@@ -27,7 +27,7 @@ function Hero() {
           </a>
 
           <a
-            href="/Alyesha_Asghar_CV.pdf"
+            href={`${import.meta.env.BASE_URL}Alyesha_Asghar_CV.pdf`}
             target="_blank"
             rel="noopener noreferrer"
             className="btn-secondary"
